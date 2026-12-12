@@ -31,7 +31,7 @@ export function RoleRotator() {
         ))}
       </AnimatePresence>
 
-      <p className="roles__hi">Hi there! Thanks for being here ✿</p>
+      <p className="roles__hi">Hi there! Thanks for being here :)</p>
       <h2 className="roles__line">
         <motion.span layout transition={{ duration: 0.5, ease }}>
           I am&nbsp;
