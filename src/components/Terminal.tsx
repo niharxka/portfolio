@@ -31,6 +31,7 @@ const help: [string, [string, string][]][] = [
       ['linkedin', 'open my LinkedIn'],
       ['github', 'open my GitHub'],
       ['email', 'email me directly'],
+      ['resume', 'open my resume (PDF)'],
     ],
   ],
   [
@@ -151,7 +152,8 @@ export function Terminal() {
         return print(...links.map((l) => ({ kind: 'link' as const, label: l.label, text: l.text, href: l.href })))
       case 'linkedin':
       case 'github':
-      case 'email': {
+      case 'email':
+      case 'resume': {
         const l = links.find((x) => x.label === cmd)!
         print({ kind: 'link', label: l.label, text: l.text, href: l.href })
         return open(l.href)

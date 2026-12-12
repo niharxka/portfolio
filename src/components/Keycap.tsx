@@ -32,7 +32,7 @@ export function Keycap({ children, onClick, href, hint, pressed, active, classNa
   )
 
   if (href) {
-    const external = href.startsWith('http')
+    const external = href.startsWith('http') || href.endsWith('.pdf')
     return (
       <a
         className={cls}

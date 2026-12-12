@@ -146,6 +146,7 @@ export const contact = {
     { label: 'Email', href: 'mailto:niiharika.sapre@gmail.com' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/niharikasapre' },
     { label: 'GitHub', href: 'https://github.com/niharxka' },
+    { label: 'Resume', href: '/resume/Niharika_Sapre_Resume.pdf' },
   ],
 }
 
