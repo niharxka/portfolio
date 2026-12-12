@@ -6,7 +6,7 @@
 export const name = { first: 'Niharika', last: 'Sapre' }
 
 /** "Double-sided" fact cards on the intro screen. Hover / tap flips them to the back. */
-export const factsTitle = 'About me — it’s double sided 😌'
+export const factsTitle = 'About me! It’s double sided!'
 
 export const funFacts: { front: string; back: string; emoji: string }[] = [
   { emoji: '📍', front: 'Based in San Diego, CA', back: 'But my heart is in the Bay 💗' },
