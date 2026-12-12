@@ -6,11 +6,11 @@
 export const name = { first: 'Niharika', last: 'Sapre' }
 
 /** "Double-sided" fact cards on the intro screen. Hover / tap flips them to the back. */
-export const factsTitle = 'About me! It’s double sided!'
+export const factsTitle = 'About me! (PS, it’s double sided!)'
 
 export const funFacts: { front: string; back: string; emoji: string }[] = [
-  { emoji: '📍', front: 'Based in San Diego, CA', back: 'But my heart is in the Bay 💗' },
-  { emoji: '🌊', front: 'UC San Diego', back: 'Lived in an ocean-view dorm for 2 years' },
+  { emoji: '📍', front: 'Based in San Diego, CA!', back: 'But my heart is in the Bay 💗' },
+  { emoji: '🌊', front: 'UC San Diego', back: 'Lived in an ocean-view dorm for 2 years :D' },
   { emoji: '💻', front: 'Double CS Major', back: 'Computer Science & Cognitive Science, Spec. Machine Learning' },
   { emoji: '🎓', front: 'Graduating: June 2028', back: 'Can’t believe I’m almost outta here!' },
 ]
@@ -18,19 +18,27 @@ export const funFacts: { front: string; back: string; emoji: string }[] = [
 /** Popups for things on the desk. Keys must match the hotspots in Desk.tsx.
  *  `body` can be a sentence, or a list (rendered as bullet points). */
 export const deskItems: Record<string, { title: string; body: string | string[] }> = {
-  me: { title: 'Hi, that’s me!', body: 'Usually right here: building something, debugging something, or both, with a jug of water in reach.' },
-  laptop: { title: 'My 15-inch mac', body: 'Where I’m always building, learning, beholding, and blogging' },
-  mug: { title: 'Your reminder to go sip some water!', body: 'I drink at least 4 of these a day' },
+  me: { 
+    title: 'Hi, that’s me!', 
+    body: '' },
+  laptop: { 
+    title: 'My 15-inch mac', 
+    body: 'Where I’m always building, learning, beholding, and blogging' },
+  mug: { 
+    title: 'Your reminder to go sip some water!', 
+    body: 'I drink at least 4 of these a day' },
   clock: {
     title: 'Running on schedule',
     body: 'Google Calendar, handwritten schedules, alarms, and Pomodoro timers run my life.',
   },
-  books: { title: 'Book Reccs', body: ['Every Summer After', 'Smarter, Faster, Better', 'The Bhagavad Gītā As It Is'] },
+  books: { 
+    title: 'Book Reccs!', 
+    body: ['Every Summer After', 'Smarter, Faster, Better', 'The Bhagavad Gītā As It Is'] },
   lamp: {
     title: 'Late-night lamp',
     body: 'Yea, early bird gets the worm, but night owl gets the stillness of a world asleep, a mind awake, and endless room to dream.',
   },
-  cat: { title: 'Meow?', body: 'Meet Tina, my hypothetical cat' },
+  cat: { title: 'Meow?', body: 'Tina, my hypothetical cat' },
 }
 
 /** Easter egg: click the water bottle 5+ times */
@@ -60,7 +68,7 @@ export const board: {
 export const roles = [
   { text: 'a product manager', color: '#c2577f' },
   { text: 'a developer', color: '#7a5bc4' },
-  { text: 'obsessed with AI', color: '#d07a4a' },
+  { text: 'a machine learner', color: '#d07a4a' },
 ] as const
 
 export { projects, type Project } from './projects'
@@ -125,9 +133,7 @@ export const about = {
     'Outside of work, I sing and play the harmonium, an Indian classical instrument, everywhere from the streets of the Bay Area to festivals of 4,000+ people. I love bringing people together, whether that’s connecting tech founders with monks who practice yoga or hosting events for friends, family, and community. And to stay grounded: meditation, journaling, and a run every day.',
   ],
   currently: [
-    ['Training', 'Lumnus’s next intern cohort'],
     ['Building', 'TrekSpert'],
-    ['Consulting', 'Lumnus Consulting'],
     ['Studying', 'CS + Cog Sci @ UCSD'],
   ] as [string, string][],
   /** grouped the way recruiters scan a skills section */
